@@ -14,7 +14,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225657/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" group-title="央视" tvg-chno="604",CCTV-2
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226360/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="H265-CCTV-2高清4M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv2/cctv-2gq4xtb.png" tvg-chno="663",H265-CCTV-2高清4M
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv2/cctv-2gq4xtb.png" tvg-chno="663",H265-CCTV-2高清4M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225657/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-3/C3JSKDXTB.png" tvg-chno="3",CCTV-3
@@ -26,7 +26,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226358/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" group-title="央视" tvg-chno="606",CCTV-4
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226361/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv4/GXC4TB0731.png" tvg-chno="20000",CCTV-4高清8M
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv4/GXC4TB0731.png" tvg-chno="20000",CCTV-4高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225922/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" group-title="央视" tvg-chno="607",CCTV-5
@@ -38,10 +38,10 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226363/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/hdcctv05plus/C55JSKDXTB.png" tvg-chno="6",CCTV5+
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225712/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv5/JSKDCCTV5CGQTB.png" tvg-chno="205",CCTV-5高清8M
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv5/JSKDCCTV5CGQTB.png" tvg-chno="205",CCTV-5高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225925/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="H265-CCTV-5高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-2500k-1080P-cctv5/cctv5hd1080tb.png" tvg-chno="865",H265-CCTV-5高清8M
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="H265-CCTV-5" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-2500k-1080P-cctv5/cctv5hd1080tb.png" tvg-chno="865",H265-CCTV-5高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225801/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-6/C6JSKDXTB.png" tvg-chno="7",CCTV-6
@@ -62,7 +62,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225716/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="央视" tvg-chno="611",CCTV-8
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226362/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv8/JSKDCCTV8CGQTB.png" tvg-chno="209",CCTV-8高清8M
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv8/JSKDCCTV8CGQTB.png" tvg-chno="209",CCTV-8高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226001/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV-8K" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-100M-4320P-cctv8k/dsjfasd2.png" tvg-chno="361",CCTV-8K
@@ -92,7 +92,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225739/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" group-title="央视" tvg-chno="614",CCTV-11
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226367/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv11/GXC11TB0731.png" tvg-chno="20001",CCTV-11高清8M
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv11/GXC11TB0731.png" tvg-chno="20001",CCTV-11高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225895/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-12/C12JSKDXTB.png" tvg-chno="15",CCTV-12
@@ -101,7 +101,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225645/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="央视" tvg-chno="615",CCTV-12
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226370/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv12/JSKDCCTV12CGQTB.png" tvg-chno="214",CCTV-12高清8M
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv12/JSKDCCTV12CGQTB.png" tvg-chno="214",CCTV-12高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226013/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-13/C13JSKDXTB.png" tvg-chno="16",CCTV-13
@@ -110,7 +110,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226046/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="央视" tvg-chno="616",CCTV-13
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226368/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13超高清" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv13/GXC13TB0731.png" tvg-chno="20002",CCTV-13超高清
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv13/GXC13TB0731.png" tvg-chno="20002",CCTV-13超高清
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226046/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-14/C14JSKDXTB.png" tvg-chno="17",CCTV-14
@@ -125,7 +125,7 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225693/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" group-title="央视" tvg-chno="618",CCTV-15
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226375/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv15/GXC15TB0731.png" tvg-chno="20003",CCTV-15高清8M
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv15/GXC15TB0731.png" tvg-chno="20003",CCTV-15高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225945/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv16/CCTV16TYYXTB.png" tvg-chno="516",CCTV-16
@@ -143,10 +143,10 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225766/index.m3u8?service
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17" group-title="央视" tvg-chno="620",CCTV-17
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226371/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17高清8M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv17/GXC17TB0731.png" tvg-chno="20004",CCTV-17高清8M
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv17/GXC17TB0731.png" tvg-chno="20004",CCTV-17高清8M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225910/index.m3u8?servicetype=1
 #EXTGRP:央视
-#EXTINF:-1 tvg-id="CCTVNEWS" tvg-name="CCTVNEWS高清4M" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-cctvennews/CCTVNYXTB0225.png" tvg-chno="334",CCTVNEWS高清4M
+#EXTINF:-1 tvg-id="CCTVNEWS" tvg-name="CCTVNEWS" group-title="央视" tvg-logo="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-cctvennews/CCTVNYXTB0225.png" tvg-chno="334",CCTVNEWS高清4M
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225816/index.m3u8?servicetype=1
 #EXTGRP:央视
 #EXTINF:-1 tvg-id="CGTN新闻" tvg-name="CGTN-新闻" group-title="央视" tvg-chno="650",CGTN-新闻
