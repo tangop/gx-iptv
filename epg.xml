@@ -745,467 +745,467 @@
     <display-name lang="zh">纯享4K</display-name>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-20M-2160P-chunxiang4k/xbyxtbcx4k.png" />
   </channel>
-  <programme channel="CCTV1" start="20261223042200 +0800" stop="20261223045230 +0800">
-    <title lang="zh">今日说法</title>
+  <programme channel="CCTV1" start="20261223083630 +0800" stop="20261223092220 +0800">
+    <title lang="zh">生活圈</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-1/cctv1.jpg" />
   </programme>
-  <programme channel="CCTV2" start="20261223043140 +0800" stop="20261223050010 +0800">
-    <title lang="zh">回家吃饭</title>
+  <programme channel="CCTV2" start="20261223070100 +0800" stop="20261223090000 +0800">
+    <title lang="zh">第一时间</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-2/cctv2.jpg" />
   </programme>
-  <programme channel="CCTV3" start="20261223043110 +0800" stop="20261223053110 +0800">
-    <title lang="zh">国音正青春</title>
+  <programme channel="CCTV3" start="20261223082140 +0800" stop="20261223100005 +0800">
+    <title lang="zh">笑有新生2026</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-3/cctv3.jpg" />
   </programme>
-  <programme channel="CCTV4" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">今日关注</title>
+  <programme channel="CCTV4" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">今日环球</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CCTV5" start="20261223040000 +0800" stop="20261223053000 +0800">
-    <title lang="zh">世界田联钻石联赛-伦敦站</title>
+  <programme channel="CCTV5" start="20261223080300 +0800" stop="20261223090100 +0800">
+    <title lang="zh">自由式滑雪大跳台世界杯-北京站</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CCTV5+" start="20261223040000 +0800" stop="20261223053000 +0800">
-    <title lang="zh">温布尔登网球锦标赛-女单决赛</title>
+  <programme channel="CCTV5+" start="20261223083000 +0800" stop="20261223100000 +0800">
+    <title lang="zh">德甲联赛-第14轮-勒沃库森VS法兰克福</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CCTV6" start="20261223033600 +0800" stop="20261223051500 +0800">
-    <title lang="zh">最后的维加斯</title>
+  <programme channel="CCTV6" start="20261223081200 +0800" stop="20261223095200 +0800">
+    <title lang="zh">观山太保</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-6/cctv6.jpg" />
   </programme>
-  <programme channel="CCTV7" start="20261223011200 +0800" stop="20261223060200 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV7" start="20261223082830 +0800" stop="20261223090300 +0800">
+    <title lang="zh">第二战场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-7/cctv7.jpg" />
   </programme>
-  <programme channel="CCTV8" start="20261223035530 +0800" stop="20261223044200 +0800">
-    <title lang="zh">高兴的酸甜苦辣9</title>
+  <programme channel="CCTV8" start="20261223084840 +0800" stop="20261223094525 +0800">
+    <title lang="zh">大决战13</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-8/cctv8.jpg" />
   </programme>
-  <programme channel="CCTV" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="CCTV" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http" />
   </programme>
-  <programme channel="CCTV9" start="20261223041100 +0800" stop="20261223044630 +0800">
-    <title lang="zh">活力·源:野性的呼唤第二季3</title>
+  <programme channel="CCTV9" start="20261223083100 +0800" stop="20261223092700 +0800">
+    <title lang="zh">特别呈现:风起三山开新网</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-news/cct9.jpg" />
   </programme>
-  <programme channel="CCTV9(英)" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">时代写真(英)</title>
+  <programme channel="CCTV9(英)" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">特别呈现(英)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-9/cctv9y.jpg" />
   </programme>
-  <programme channel="CCTV10" start="20261223024500 +0800" stop="20261223055800 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV10" start="20261223085800 +0800" stop="20261223094500 +0800">
+    <title lang="zh">健康之路</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-10/cctv10.jpg" />
   </programme>
-  <programme channel="CCTV11" start="20261223004400 +0800" stop="20261223060000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV11" start="20261223083125 +0800" stop="20261223091325 +0800">
+    <title lang="zh">青春戏苑</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-11/cctv1.jpg" />
   </programme>
-  <programme channel="CCTV12" start="20261223020900 +0800" stop="20261223055500 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV12" start="20261223083200 +0800" stop="20261223092500 +0800">
+    <title lang="zh">普法剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-12/cctv12.jpg" />
   </programme>
-  <programme channel="CCTV13" start="20261223043300 +0800" stop="20261223050000 +0800">
-    <title lang="zh">新闻1+1</title>
+  <programme channel="CCTV13" start="20261223070100 +0800" stop="20261223090000 +0800">
+    <title lang="zh">朝闻天下</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-13/cctv13.jpg" />
   </programme>
-  <programme channel="CCTV14" start="20261223010700 +0800" stop="20261223055500 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV14" start="20261223084500 +0800" stop="20261223120000 +0800">
+    <title lang="zh">动画大放映:熊出没之神奇宝物</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-14/cctv14.jpg" />
   </programme>
-  <programme channel="CCTV15" start="20261223004800 +0800" stop="20261223055800 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV15" start="20261223084630 +0800" stop="20261223105800 +0800">
+    <title lang="zh">CCTV音乐厅-启航2026</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-15/cctv15.jpg" />
   </programme>
-  <programme channel="CCTV16" start="20261223040000 +0800" stop="20261223052500 +0800">
-    <title lang="zh">CBA-第15轮-广东东阳光VS北京控股</title>
+  <programme channel="CCTV16" start="20261223073500 +0800" stop="20261223090500 +0800">
+    <title lang="zh">斯诺克英国锦标赛</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-cctv16/CCTV16HB.jpg" />
   </programme>
-  <programme channel="CCTV17" start="20261223010000 +0800" stop="20261223055200 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="CCTV17" start="20261223085200 +0800" stop="20261223092030 +0800">
+    <title lang="zh">田园帮帮团</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/cctv-17/cctv17nyhb1.jpg" />
   </programme>
-  <programme channel="CCTVNEWS" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">对话</title>
+  <programme channel="CCTVNEWS" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">全球财经</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-cctvennews/lhalsh.jpg" />
   </programme>
-  <programme channel="CGTN新闻" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">对话</title>
+  <programme channel="CGTN新闻" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">全球财经</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CGTN纪实" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">时代写真(英)</title>
+  <programme channel="CGTN纪实" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">特别呈现(英)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CGTN俄语" start="20261223040000 +0800" stop="20261223044500 +0800">
+  <programme channel="CGTN俄语" start="20261223084500 +0800" stop="20261223093000 +0800">
     <title lang="zh">电视剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mg-eyu/mgxphb10.png" />
   </programme>
-  <programme channel="CGTN法语" start="20261223043000 +0800" stop="20261223051500 +0800">
-    <title lang="zh">电视剧场</title>
+  <programme channel="CGTN法语" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">专题</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mg-fayu/mgxphb12.png" />
   </programme>
-  <programme channel="CGTN西语" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">动画剧场</title>
+  <programme channel="CGTN西语" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">这就是中国</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/KDSBHB/YXXBY.jpg" />
   </programme>
-  <programme channel="CGTN阿语" start="20261223043000 +0800" stop="20261223051500 +0800">
-    <title lang="zh">电视剧场</title>
+  <programme channel="CGTN阿语" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">现代故事</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mg-alby/mgxphb11.png" />
   </programme>
-  <programme channel="央视" start="20261223040000 +0800" stop="20261223060100 +0800">
-    <title lang="zh">再见2</title>
+  <programme channel="央视" start="20261223085800 +0800" stop="20261223094500 +0800">
+    <title lang="zh">好好的时光17</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="凤凰中文台" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">凤凰全球连线</title>
+  <programme channel="凤凰中文台" start="20261223070000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">凤凰早班车</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/fhchinese/fhchinesepd.jpg" />
   </programme>
-  <programme channel="凤凰资讯" start="20261223043000 +0800" stop="20261223045700 +0800">
-    <title lang="zh">凤凰正点播报</title>
+  <programme channel="凤凰资讯" start="20261223085700 +0800" stop="20261223090000 +0800">
+    <title lang="zh">凤凰气象站</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/fhzixun/fhzixunpd.jpg" />
   </programme>
-  <programme channel="凤凰香港" start="20261223043000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">军情观察室</title>
+  <programme channel="凤凰香港" start="20261223085700 +0800" stop="20261223090000 +0800">
+    <title lang="zh">凤凰气象站</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/fhhongkong/fhhongkongpd.jpg" />
   </programme>
-  <programme channel="广西卫视" start="20261223010500 +0800" stop="20261223055700 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="广西卫视" start="20261223084000 +0800" stop="20261223105000 +0800">
+    <title lang="zh">电影:奇袭</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/guangxistv/guangxistv.jpg" />
   </programme>
-  <programme channel="广西卫视（测试）" start="20261223010500 +0800" stop="20261223055700 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="广西卫视（测试）" start="20261223084000 +0800" stop="20261223105000 +0800">
+    <title lang="zh">电影:奇袭</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/guangxistv/GXWSHHB.jpg" />
   </programme>
-  <programme channel="南方卫视" start="20261223043200 +0800" stop="20261223045300 +0800">
+  <programme channel="南方卫视" start="20261223082400 +0800" stop="20261223092600 +0800">
     <title lang="zh">剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-nanfangstv/nfwszwgfdeddedy.jpg" />
   </programme>
-  <programme channel="广东卫视" start="20261223043000 +0800" stop="20261223044400 +0800">
-    <title lang="zh">纪录片:四海潮味4</title>
+  <programme channel="广东卫视" start="20261223084900 +0800" stop="20261223094200 +0800">
+    <title lang="zh">上午剧场:手枪队39</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/guangdongstv/guangdongstv.jpg" />
   </programme>
-  <programme channel="深圳卫视" start="20261223041000 +0800" stop="20261223045400 +0800">
-    <title lang="zh">不夜场:旗袍旗袍35</title>
+  <programme channel="深圳卫视" start="20261223085800 +0800" stop="20261223094100 +0800">
+    <title lang="zh">精品剧场:盗火线29</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="珠江卫视" start="20261223043500 +0800" stop="20261223052400 +0800">
-    <title lang="zh">铁血红安24</title>
+  <programme channel="珠江卫视" start="20261223080900 +0800" stop="20261223091000 +0800">
+    <title lang="zh">第一声枪响1</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="北京卫视" start="20261223042100 +0800" stop="20261223050500 +0800">
-    <title lang="zh">午夜剧场:风起洛阳8</title>
+  <programme channel="北京卫视" start="20261223070100 +0800" stop="20261223090300 +0800">
+    <title lang="zh">北京您早</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/beijingstv/beijings.jpg" />
   </programme>
-  <programme channel="北京卫视4K-25P" start="20261223042100 +0800" stop="20261223050500 +0800">
-    <title lang="zh">午夜剧场:风起洛阳8</title>
+  <programme channel="北京卫视4K-25P" start="20261223070100 +0800" stop="20261223090300 +0800">
+    <title lang="zh">北京您早</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="北京卫视4K-50P" start="20261223042100 +0800" stop="20261223050500 +0800">
-    <title lang="zh">午夜剧场:风起洛阳8</title>
+  <programme channel="北京卫视4K-50P" start="20261223070100 +0800" stop="20261223090300 +0800">
+    <title lang="zh">北京您早</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="东方卫视" start="20261223043800 +0800" stop="20261223052100 +0800">
-    <title lang="zh">寻秦记8</title>
+  <programme channel="东方卫视" start="20261223070100 +0800" stop="20261223085900 +0800">
+    <title lang="zh">看东方</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/dongfangstv/dongfangweishi.jpg" />
   </programme>
-  <programme channel="浙江卫视" start="20261223041900 +0800" stop="20261223050000 +0800">
-    <title lang="zh">凌晨剧场:我们的婚姻19</title>
+  <programme channel="浙江卫视" start="20261223082800 +0800" stop="20261223091300 +0800">
+    <title lang="zh">经典剧场:九重紫18</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/zhejiangstv/zhejiangweishi.jpg" />
   </programme>
-  <programme channel="江苏卫视" start="20261223010000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="江苏卫视" start="20261223082400 +0800" stop="20261223091200 +0800">
+    <title lang="zh">情感剧场二:悬案5</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiangsustv/jiangsuws.jpg" />
   </programme>
-  <programme channel="江苏卫视4K-25P" start="20261223010000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="江苏卫视4K-25P" start="20261223082400 +0800" stop="20261223091200 +0800">
+    <title lang="zh">情感剧场二:悬案5</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="江苏卫视4K-50P" start="20261223010000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="江苏卫视4K-50P" start="20261223082400 +0800" stop="20261223091200 +0800">
+    <title lang="zh">情感剧场二:悬案5</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="湖南卫视" start="20261223010000 +0800" stop="20261223055400 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="湖南卫视" start="20261223084700 +0800" stop="20261223093300 +0800">
+    <title lang="zh">偶像独播剧场:璀璨人生5</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/hunanstv/hunanws.jpg" />
   </programme>
-  <programme channel="山东卫视" start="20261223042600 +0800" stop="20261223045900 +0800">
-    <title lang="zh">电视剧:雪豹25</title>
+  <programme channel="山东卫视" start="20261223085600 +0800" stop="20261223094100 +0800">
+    <title lang="zh">爱家剧场:大决战53</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="四川卫视" start="20261223010000 +0800" stop="20261223060100 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="四川卫视" start="20261223083400 +0800" stop="20261223091600 +0800">
+    <title lang="zh">中国爱大剧场:天狼星行动12</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/sichuanstv/sichuanws.jpg" />
   </programme>
-  <programme channel="河南卫视" start="20261223000900 +0800" stop="20261223055700 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="河南卫视" start="20261223083200 +0800" stop="20261223094900 +0800">
+    <title lang="zh">梨园春天天看</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/henanstv/henanstvpd2.jpg" />
   </programme>
-  <programme channel="湖北卫视" start="20261223024500 +0800" stop="20261223052200 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="湖北卫视" start="20261223084100 +0800" stop="20261223091000 +0800">
+    <title lang="zh">动画片</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="东南卫视" start="20261223042000 +0800" stop="20261223053800 +0800">
-    <title lang="zh">海洋季风-海好遇见你</title>
+  <programme channel="东南卫视" start="20261223084100 +0800" stop="20261223091000 +0800">
+    <title lang="zh">上午剧场:包青天之碧血丹心28</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/dongnanstv/dongnanweishi.jpg" />
   </programme>
-  <programme channel="厦门卫视" start="20261223031500 +0800" stop="20261223044500 +0800">
-    <title lang="zh">我的继父是偶像(闽)39-40</title>
+  <programme channel="厦门卫视" start="20261223084000 +0800" stop="20261223092000 +0800">
+    <title lang="zh">斗阵来讲古(重)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="天津卫视" start="20261223041700 +0800" stop="20261223050200 +0800">
-    <title lang="zh">凌晨剧场一:醒来10</title>
+  <programme channel="天津卫视" start="20261223083400 +0800" stop="20261223091600 +0800">
+    <title lang="zh">休闲剧场:我和她的传奇情仇8</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/tianjinstv/tianjinws.jpg" />
   </programme>
-  <programme channel="重庆卫视" start="20261223024550 +0800" stop="20261223052104 +0800">
-    <title lang="zh">谢谢你来了</title>
+  <programme channel="重庆卫视" start="20261223082618 +0800" stop="20261223091342 +0800">
+    <title lang="zh">苍狼55</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/chongqingstv/chongqingstv.jpg" />
   </programme>
-  <programme channel="河北卫视" start="20261223010800 +0800" stop="20261223063000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="河北卫视" start="20261223084100 +0800" stop="20261223091000 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/hebeistv/hebeiws.jpg" />
   </programme>
-  <programme channel="辽宁卫视" start="20261223002800 +0800" stop="20261223051500 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="辽宁卫视" start="20261223084000 +0800" stop="20261223091100 +0800">
+    <title lang="zh">白天剧场:二叔33</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/liaoningstv/liaoningws.jpg" />
   </programme>
-  <programme channel="黑龙江卫视" start="20261223040200 +0800" stop="20261223044700 +0800">
-    <title lang="zh">早晨剧场:狼毒花11</title>
+  <programme channel="黑龙江卫视" start="20261223083100 +0800" stop="20261223090500 +0800">
+    <title lang="zh">动画片:皮皮鲁和鲁西西地球之钟奇遇记第三季</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="陕西卫视" start="20261223011300 +0800" stop="20261223062900 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="陕西卫视" start="20261223083400 +0800" stop="20261223092400 +0800">
+    <title lang="zh">温情剧场:薛平贵与王宝钏49</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/shanxi1stv/shanxi1stv.jpg" />
   </programme>
-  <programme channel="安徽卫视" start="20261222235900 +0800" stop="20261223060100 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="安徽卫视" start="20261223084500 +0800" stop="20261223095400 +0800">
+    <title lang="zh">海豚万家剧场:花开如梦18</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="江西卫视" start="20261223011300 +0800" stop="20261223060000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="江西卫视" start="20261223083400 +0800" stop="20261223090100 +0800">
+    <title lang="zh">白天剧场:山河同在40</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiangxistv/jiangxiws.jpg" />
   </programme>
-  <programme channel="山西卫视" start="20261223040400 +0800" stop="20261223060900 +0800">
-    <title lang="zh">电影</title>
+  <programme channel="山西卫视" start="20261223085100 +0800" stop="20261223112900 +0800">
+    <title lang="zh">电影:英雄虎胆</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/shanxistv/shanxistv.jpg" />
   </programme>
-  <programme channel="云南卫视" start="20261223041800 +0800" stop="20261223044600 +0800">
-    <title lang="zh">多彩高原·生命之歌</title>
+  <programme channel="云南卫视" start="20261223083300 +0800" stop="20261223091100 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/yntv1/yunnanws.jpg" />
   </programme>
-  <programme channel="贵州卫视" start="20261223042800 +0800" stop="20261223052900 +0800">
-    <title lang="zh">这一站，贵州·风物新生</title>
+  <programme channel="贵州卫视" start="20261223085200 +0800" stop="20261223094800 +0800">
+    <title lang="zh">上午剧场:薛平贵与王宝钏16</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/guizhoustv/guizhoustv.jpg" />
   </programme>
-  <programme channel="吉林卫视" start="20261223043400 +0800" stop="20261223052000 +0800">
-    <title lang="zh">清晨剧场:上甘岭8</title>
+  <programme channel="吉林卫视" start="20261223083300 +0800" stop="20261223090400 +0800">
+    <title lang="zh">田园剧场:薛仁贵传奇39</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jilin1/jilinws.jpg" />
   </programme>
-  <programme channel="三沙卫视" start="20261223003000 +0800" stop="20261223070000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="三沙卫视" start="20261223084500 +0800" stop="20261223090000 +0800">
+    <title lang="zh">海洋音乐厅</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="海南卫视" start="20261223042000 +0800" stop="20261223045900 +0800">
-    <title lang="zh">动画片:海底小纵队第十季</title>
+  <programme channel="海南卫视" start="20261223084900 +0800" stop="20261223091700 +0800">
+    <title lang="zh">阳光剧场:武松60</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/lvyoustv/hnwspdt.jpg" />
   </programme>
-  <programme channel="甘肃卫视" start="20261223043700 +0800" stop="20261223050300 +0800">
-    <title lang="zh">新闻晚高峰</title>
+  <programme channel="甘肃卫视" start="20261223084700 +0800" stop="20261223092400 +0800">
+    <title lang="zh">雄关剧场:飞虎神鹰9</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/gansustv/gsws.jpg" />
   </programme>
-  <programme channel="内蒙古卫视" start="20261223020200 +0800" stop="20261223050000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="内蒙古卫视" start="20261223083600 +0800" stop="20261223090700 +0800">
+    <title lang="zh">经典剧场:三国117</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/neimenggustv/neimenggus.jpg" />
   </programme>
-  <programme channel="新疆卫视" start="20261223040800 +0800" stop="20261223044800 +0800">
-    <title lang="zh">星夜剧场二:锻刀之绝地重生5</title>
+  <programme channel="新疆卫视" start="20261223084300 +0800" stop="20261223091400 +0800">
+    <title lang="zh">真实纪录</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xjtv1/xinjiangws.jpg" />
   </programme>
-  <programme channel="宁夏卫视" start="20261223043700 +0800" stop="20261223052200 +0800">
-    <title lang="zh">清晨剧场:梦中的那片海7</title>
+  <programme channel="宁夏卫视" start="20261223082400 +0800" stop="20261223091200 +0800">
+    <title lang="zh">白天剧场:小巷人家8</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/ningxiastv/ningxiastv.jpg" />
   </programme>
-  <programme channel="青海卫视" start="20261223020000 +0800" stop="20261223070000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="青海卫视" start="20261223084000 +0800" stop="20261223091400 +0800">
+    <title lang="zh">昆仑剧场:薛丁山28</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/qinghaistv/qinghaistvpd2.jpg" />
   </programme>
-  <programme channel="安多卫视" start="20261223010000 +0800" stop="20261223070100 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="安多卫视" start="20261223075100 +0800" stop="20261223110000 +0800">
+    <title lang="zh">电视剧:芝麻胡同6-9</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-anduostv/ADHHBGX0329.jpg" />
   </programme>
-  <programme channel="康巴卫视" start="20261223043500 +0800" stop="20261223060000 +0800">
+  <programme channel="康巴卫视" start="20261223082100 +0800" stop="20261223102000 +0800">
     <title lang="zh">康巴剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-kambatv/KBHHBGX0329.jpg" />
   </programme>
-  <programme channel="西藏卫视" start="20261223014700 +0800" stop="20261223020000 +0800">
-    <title lang="zh">读行西藏</title>
+  <programme channel="西藏卫视" start="20261223080900 +0800" stop="20261223083000 +0800">
+    <title lang="zh">电视剧:二万五千里之绝境8</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xizangstv/xzfq.jpg" />
   </programme>
-  <programme channel="西藏卫视藏语频道" start="20261223020000 +0800" stop="20261223053000 +0800">
-    <title lang="zh">检修</title>
+  <programme channel="西藏卫视藏语频道" start="20261223085838 +0800" stop="20261223085921 +0800">
+    <title lang="zh">宣传片</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/zangyustv/xzwszypdhbpdt.jpg" />
   </programme>
-  <programme channel="兵团卫视(标清)" start="20261223043800 +0800" stop="20261223052300 +0800">
-    <title lang="zh">午夜剧场:可爱的中国22</title>
+  <programme channel="兵团卫视(标清)" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">兵团新闻联播</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="兵团卫视" start="20261223043800 +0800" stop="20261223052300 +0800">
-    <title lang="zh">午夜剧场:可爱的中国22</title>
+  <programme channel="兵团卫视" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">兵团新闻联播</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-bingtuanstv/BTWSGX.png" />
   </programme>
-  <programme channel="延边卫视" start="20261223043500 +0800" stop="20261223045000 +0800">
-    <title lang="zh">每周一歌</title>
+  <programme channel="延边卫视" start="20261223085700 +0800" stop="20261223100500 +0800">
+    <title lang="zh">电视剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-yanbianstv/YBHHBGX0329.jpg" />
   </programme>
-  <programme channel="广西新闻" start="20261223011500 +0800" stop="20261223060000 +0800">
-    <title lang="zh">关机检修</title>
+  <programme channel="广西新闻" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">新闻在线(重播)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西综艺旅游" start="20261223010000 +0800" stop="20261223060000 +0800">
-    <title lang="zh">法治最前线(12月22日)</title>
+  <programme channel="广西综艺旅游" start="20261223073000 +0800" stop="20261223103000 +0800">
+    <title lang="zh">上午剧场:32集电视剧:铁血征途(15-17)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西都市" start="20261223013000 +0800" stop="20261223060000 +0800">
-    <title lang="zh">设备检修</title>
+  <programme channel="广西都市" start="20261223071000 +0800" stop="20261223115000 +0800">
+    <title lang="zh">阳光剧场:56集电视剧:一言九鼎(17-22)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西影视" start="20261223013000 +0800" stop="20261223060000 +0800">
-    <title lang="zh">检修</title>
+  <programme channel="广西影视" start="20261223082500 +0800" stop="20261223091500 +0800">
+    <title lang="zh">早安剧场电视剧</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西足球赛事" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="广西足球赛事" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西移动数字电视" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="广西移动数字电视" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西乐思购" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="广西乐思购" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西慢享时光宣传片-1080码率" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="广西慢享时光宣传片-1080码率" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="广西慢享时光宣传片-1440码率" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="广西慢享时光宣传片-1440码率" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享两江四湖" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享两江四湖" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享漓江-相公山" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享漓江-相公山" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享赛事直播07" start="20261223040000 +0800" stop="20261223060000 +0800">
-    <title lang="zh">电视节目</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jzongyi12.png" />
-  </programme>
-  <programme channel="慢享赛事直播08" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享赛事直播07" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jzongyi12.png" />
   </programme>
-  <programme channel="慢享赛事直播09" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享赛事直播08" start="20261223080000 +0800" stop="20261223100000 +0800">
+    <title lang="zh">电视节目</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jzongyi12.png" />
+  </programme>
+  <programme channel="慢享赛事直播09" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享遇龙河" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享遇龙河" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享邕城日出日落" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享邕城日出日落" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">慢享邕城日出日落</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="慢享邕城日出日落慢直播" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="慢享邕城日出日落慢直播" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="龙胜梯田" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="龙胜梯田" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="南宁新闻综合" start="20261223040000 +0800" stop="20261223063000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="南宁新闻综合" start="20261223073000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">新闻夜班</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="南宁公共频道" start="20261222234200 +0800" stop="20261223072200 +0800">
-    <title lang="zh">梅卿快车道</title>
+  <programme channel="南宁公共频道" start="20261223082700 +0800" stop="20261223092500 +0800">
+    <title lang="zh">夜班一周</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-nanninggg/tgrgh8789.jpg" />
   </programme>
-  <programme channel="南宁影视娱乐" start="20261223001000 +0800" stop="20261223065500 +0800">
-    <title lang="zh">老友剧场</title>
+  <programme channel="南宁影视娱乐" start="20261223082500 +0800" stop="20261223124700 +0800">
+    <title lang="zh">小山正在秀</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="南宁影视娱乐频道" start="20261223001000 +0800" stop="20261223065500 +0800">
-    <title lang="zh">老友剧场</title>
+  <programme channel="南宁影视娱乐频道" start="20261223082500 +0800" stop="20261223124700 +0800">
+    <title lang="zh">小山正在秀</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-nanningyssh/gfsdgfd63565.jpg" />
   </programme>
-  <programme channel="南宁都市生活" start="20261223001700 +0800" stop="20261223065000 +0800">
-    <title lang="zh">帮得行动</title>
+  <programme channel="南宁都市生活" start="20261223080200 +0800" stop="20261223094000 +0800">
+    <title lang="zh">健康绿城</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="南宁都市生活频道" start="20261223001700 +0800" stop="20261223065000 +0800">
-    <title lang="zh">帮得行动</title>
+  <programme channel="南宁都市生活频道" start="20261223080200 +0800" stop="20261223094000 +0800">
+    <title lang="zh">健康绿城</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-nanningdssh/sdjofjkldsj.jpg" />
   </programme>
-  <programme channel="柳州新闻综合" start="20261223000600 +0800" stop="20261223070100 +0800">
-    <title lang="zh">柳州新闻</title>
+  <programme channel="柳州新闻综合" start="20261223081200 +0800" stop="20261223090000 +0800">
+    <title lang="zh">惠生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="柳州新闻综合频道" start="20261223000600 +0800" stop="20261223070100 +0800">
-    <title lang="zh">柳州新闻</title>
+  <programme channel="柳州新闻综合频道" start="20261223081200 +0800" stop="20261223090000 +0800">
+    <title lang="zh">惠生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="柳州公共" start="20261223004900 +0800" stop="20261223011400 +0800">
-    <title lang="zh">健康第一线</title>
+  <programme channel="柳州公共" start="20261223074800 +0800" stop="20261223085800 +0800">
+    <title lang="zh">知音人间</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="柳州公共频道" start="20261223011400 +0800" stop="20261223072100 +0800">
+  <programme channel="柳州公共频道" start="20261223085800 +0800" stop="20261223100100 +0800">
+    <title lang="zh">记者再报告</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
+  </programme>
+  <programme channel="柳州科教" start="20261223083900 +0800" stop="20261223085900 +0800">
+    <title lang="zh">味道中国</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
+  </programme>
+  <programme channel="柳州科教频道" start="20261223083900 +0800" stop="20261223085900 +0800">
+    <title lang="zh">味道中国</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
+  </programme>
+  <programme channel="桂林新闻综合" start="20261223060000 +0800" stop="20261223100000 +0800">
+    <title lang="zh">白天剧场</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
+  </programme>
+  <programme channel="桂林公共频道" start="20261223072200 +0800" stop="20261223100000 +0800">
+    <title lang="zh">见证</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
+  </programme>
+  <programme channel="桂林科教旅游" start="20261223084800 +0800" stop="20261223093700 +0800">
     <title lang="zh">奇趣大自然</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="柳州科教" start="20261223003400 +0800" stop="20261223072100 +0800">
-    <title lang="zh">惠生活</title>
+  <programme channel="北海新闻综合" start="20261223084500 +0800" stop="20261223094700 +0800">
+    <title lang="zh">电视剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="柳州科教频道" start="20261223003400 +0800" stop="20261223072100 +0800">
-    <title lang="zh">惠生活</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
-  </programme>
-  <programme channel="桂林新闻综合" start="20261223021500 +0800" stop="20261223060000 +0800">
-    <title lang="zh">星空剧场</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
-  </programme>
-  <programme channel="桂林公共频道" start="20261222221800 +0800" stop="20261223070000 +0800">
-    <title lang="zh">身边</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
-  </programme>
-  <programme channel="桂林科教旅游" start="20261222234000 +0800" stop="20261223070800 +0800">
-    <title lang="zh">非常故事汇</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
-  </programme>
-  <programme channel="北海新闻综合" start="20261223003500 +0800" stop="20261223080300 +0800">
-    <title lang="zh">国际时尚汇</title>
-    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
-  </programme>
-  <programme channel="北海新闻" start="20261223003500 +0800" stop="20261223080300 +0800">
-    <title lang="zh">国际时尚汇</title>
+  <programme channel="北海新闻" start="20261223084500 +0800" stop="20261223094700 +0800">
+    <title lang="zh">电视剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-beihaixwzh/BHXWPDHHBGX1019.jpg" />
   </programme>
-  <programme channel="北海经济科教" start="20261222233200 +0800" stop="20261223080000 +0800">
-    <title lang="zh">电视剧场</title>
+  <programme channel="北海经济科教" start="20261223083900 +0800" stop="20261223091000 +0800">
+    <title lang="zh">绿色家园</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-gxbeihaikejiao/BHJJPDHHBGX1019.jpg" />
   </programme>
-  <programme channel="梧州新闻综合" start="20261222233800 +0800" stop="20261223070000 +0800">
+  <programme channel="梧州新闻综合" start="20261223080900 +0800" stop="20261223090000 +0800">
     <title lang="zh">话山论见</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-gxwuzhouxw/WZXWZHHHBGX0413.png" />
   </programme>
-  <programme channel="梧州新闻综合频道" start="20261222233800 +0800" stop="20261223070000 +0800">
+  <programme channel="梧州新闻综合频道" start="20261223080900 +0800" stop="20261223090000 +0800">
     <title lang="zh">话山论见</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-wuzhouxw/okiujki90.jpg" />
   </programme>
@@ -1221,16 +1221,16 @@
     <title lang="zh">午夜剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="玉林新闻综合" start="20261223004500 +0800" stop="20261223070500 +0800">
-    <title lang="zh">最新播报</title>
+  <programme channel="玉林新闻综合" start="20261223073500 +0800" stop="20261223090000 +0800">
+    <title lang="zh">五彩玉林</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-5000k-576P-gxyulinxwzh/YLXWHHBGX0726.jpg" />
   </programme>
-  <programme channel="玉林公共" start="20261223005000 +0800" stop="20261223083000 +0800">
-    <title lang="zh">今日新闻</title>
+  <programme channel="玉林公共" start="20261223085500 +0800" stop="20261223093500 +0800">
+    <title lang="zh">非常惠生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="玉林公共频道" start="20261223005000 +0800" stop="20261223083000 +0800">
-    <title lang="zh">今日新闻</title>
+  <programme channel="玉林公共频道" start="20261223085500 +0800" stop="20261223093500 +0800">
+    <title lang="zh">非常惠生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="钦州新闻综合" start="20261223003000 +0800" stop="20261223183000 +0800">
@@ -1245,47 +1245,47 @@
     <title lang="zh">投资收藏</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="贵港新闻综合" start="20261222233500 +0800" stop="20261223065000 +0800">
-    <title lang="zh">档案</title>
+  <programme channel="贵港新闻综合" start="20261223083000 +0800" stop="20261223090500 +0800">
+    <title lang="zh">悦系列</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="贵港公共频道" start="20261222235500 +0800" stop="20261223065000 +0800">
-    <title lang="zh">奇趣瞬间</title>
+  <programme channel="贵港公共频道" start="20261223083000 +0800" stop="20261223092000 +0800">
+    <title lang="zh">影视纪</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="贵港科教生活" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="贵港科教生活" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="百色综合" start="20261223042500 +0800" stop="20261223045000 +0800">
-    <title lang="zh">说1不2</title>
+  <programme channel="百色综合" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">直播百色</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-gxbaisezh/BSZHPDHHBGX1102.png" />
   </programme>
-  <programme channel="百色综合频道" start="20261223042500 +0800" stop="20261223045000 +0800">
-    <title lang="zh">说1不2</title>
+  <programme channel="百色综合频道" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">直播百色</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="百色公共" start="20261223000000 +0800" stop="20261223065800 +0800">
-    <title lang="zh">县区新闻展播</title>
+  <programme channel="百色公共" start="20261223085500 +0800" stop="20261223105500 +0800">
+    <title lang="zh">经典剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-gxbaisegg/BSGGPDHHBGX1102.jpg" />
   </programme>
   <programme channel="河池新闻综合" start="20261223000800 +0800" stop="20261223090100 +0800">
     <title lang="zh">经济新播报</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="河池南丹" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="河池南丹" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-gxhechinandan/HCNDHHBGX0715.jpg" />
   </programme>
-  <programme channel="贺州综合" start="20261223000500 +0800" stop="20261223081000 +0800">
-    <title lang="zh">中国旅游</title>
+  <programme channel="贺州综合" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">党旗如画</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="贺州综合频道" start="20261223000500 +0800" stop="20261223081000 +0800">
-    <title lang="zh">中国旅游</title>
+  <programme channel="贺州综合频道" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">党旗如画</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="防城港新闻综合" start="20261223001000 +0800" stop="20261223070000 +0800">
+  <programme channel="防城港新闻综合" start="20261223083500 +0800" stop="20261223090500 +0800">
     <title lang="zh">专题</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-gxfangchenggangxwzh/FCGXWZHHHBGX0413.png" />
   </programme>
@@ -1293,224 +1293,224 @@
     <title lang="zh">红树林影院</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="来宾电视台综合" start="20261223005500 +0800" stop="20261223080000 +0800">
-    <title lang="zh">中国股市报告</title>
+  <programme channel="来宾电视台综合" start="20261223080000 +0800" stop="20261223090500 +0800">
+    <title lang="zh">晨曲</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-gxlaibinzh/LBZHPDHHBGX1110.jpg" />
   </programme>
-  <programme channel="来宾综合" start="20261223005500 +0800" stop="20261223080000 +0800">
-    <title lang="zh">中国股市报告</title>
+  <programme channel="来宾综合" start="20261223080000 +0800" stop="20261223090500 +0800">
+    <title lang="zh">晨曲</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="崇左综合" start="20261222232400 +0800" stop="20261223080600 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="崇左综合" start="20261223080600 +0800" stop="20261223092000 +0800">
+    <title lang="zh">休闲剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-gxchongzuozh/CZZHHHBGX0526.png" />
   </programme>
-  <programme channel="崇左综合频道" start="20261222232400 +0800" stop="20261223080600 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="崇左综合频道" start="20261223080600 +0800" stop="20261223092000 +0800">
+    <title lang="zh">休闲剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="优漫卡通" start="20261223010000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">霸王龙雷奇</title>
+  <programme channel="优漫卡通" start="20261223084500 +0800" stop="20261223090000 +0800">
+    <title lang="zh">海底小纵队</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/youmankaton/youmankaton.jpg" />
   </programme>
-  <programme channel="卡酷动画" start="20261223043200 +0800" stop="20261223045200 +0800">
-    <title lang="zh">熊出没之小小世界</title>
+  <programme channel="卡酷动画" start="20261223084400 +0800" stop="20261223090400 +0800">
+    <title lang="zh">猪猪侠之竞速小英雄Ⅺ</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="卡酷少儿" start="20261223043200 +0800" stop="20261223045200 +0800">
-    <title lang="zh">熊出没之小小世界</title>
+  <programme channel="卡酷少儿" start="20261223084400 +0800" stop="20261223090400 +0800">
+    <title lang="zh">猪猪侠之竞速小英雄Ⅺ</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="嘉佳卡通" start="20261223043200 +0800" stop="20261223044400 +0800">
+  <programme channel="嘉佳卡通" start="20261223085700 +0800" stop="20261223090100 +0800">
     <title lang="zh">动画片</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-jiajiakaton/jjktheng.jpg" />
   </programme>
-  <programme channel="新动漫" start="20261223041500 +0800" stop="20261223051800 +0800">
-    <title lang="zh">超级伊仔</title>
+  <programme channel="新动漫" start="20261223084500 +0800" stop="20261223093800 +0800">
+    <title lang="zh">山猫侠</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="炫动卡通" start="20261223000000 +0800" stop="20261223060000 +0800">
-    <title lang="zh">静屏</title>
+  <programme channel="炫动卡通" start="20261223085200 +0800" stop="20261223090000 +0800">
+    <title lang="zh">星星班长一9</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xuandongkaton/xuandongkaton.jpg" />
   </programme>
-  <programme channel="金鹰卡通" start="20261223030500 +0800" stop="20261223050800 +0800">
-    <title lang="zh">奇妙萌可之闪耀流星</title>
+  <programme channel="金鹰卡通" start="20261223080000 +0800" stop="20261223090500 +0800">
+    <title lang="zh">熊熊帮帮团Ⅴ</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jinyingkaton/jykt.jpg" />
   </programme>
-  <programme channel="黑莓动画" start="20261223034543 +0800" stop="20261223081332 +0800">
-    <title lang="zh">CMFU学院-绅士击击剑</title>
+  <programme channel="黑莓动画" start="20261223081332 +0800" stop="20261223100605 +0800">
+    <title lang="zh">大闹天宫</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-Supercctv14/20190320hmth06.jpg" />
   </programme>
-  <programme channel="中国教育-1" start="20261223042000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">发现中国-记住乡愁第四季64</title>
+  <programme channel="中国教育-1" start="20261223084500 +0800" stop="20261223091500 +0800">
+    <title lang="zh">阳光剧场:不可能完成的任务37</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiaoyutv/jiaoyutv.jpg" />
   </programme>
-  <programme channel="中国教育2台" start="20261223040900 +0800" stop="20261223044000 +0800">
-    <title lang="zh">纪录片:村寨·美丽中国</title>
+  <programme channel="中国教育2台" start="20261223084500 +0800" stop="20261223090000 +0800">
+    <title lang="zh">墨香</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育4台" start="20261223041500 +0800" stop="20261223045500 +0800">
-    <title lang="zh">职教中国</title>
+  <programme channel="中国教育4台" start="20261223083000 +0800" stop="20261223091500 +0800">
+    <title lang="zh">一职为你</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-jiaoyutv4/tyzgjy4hb.jpg" />
   </programme>
-  <programme channel="中国教育台1" start="20261223042000 +0800" stop="20261223050000 +0800">
-    <title lang="zh">发现中国-记住乡愁第四季64</title>
+  <programme channel="中国教育台1" start="20261223084500 +0800" stop="20261223091500 +0800">
+    <title lang="zh">阳光剧场:不可能完成的任务37</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育台2" start="20261223040900 +0800" stop="20261223044000 +0800">
-    <title lang="zh">纪录片:村寨·美丽中国</title>
+  <programme channel="中国教育台2" start="20261223084500 +0800" stop="20261223090000 +0800">
+    <title lang="zh">墨香</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育台4" start="20261223041500 +0800" stop="20261223045500 +0800">
-    <title lang="zh">职教中国</title>
+  <programme channel="中国教育台4" start="20261223083000 +0800" stop="20261223091500 +0800">
+    <title lang="zh">一职为你</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="山东教育" start="20261223042000 +0800" stop="20261223055000 +0800">
-    <title lang="zh">红色影像馆</title>
+  <programme channel="山东教育" start="20261223083400 +0800" stop="20261223093900 +0800">
+    <title lang="zh">地雷英雄传</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/shandongjy/shandongjy.jpg" />
   </programme>
-  <programme channel="CHC动作电影" start="20261223041500 +0800" stop="20261223060500 +0800">
-    <title lang="zh">惊天大营救</title>
+  <programme channel="CHC动作电影" start="20261223074000 +0800" stop="20261223090500 +0800">
+    <title lang="zh">黑蜥蜴</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="CHC家庭影院" start="20261223043500 +0800" stop="20261223061000 +0800">
-    <title lang="zh">冬至</title>
+  <programme channel="CHC家庭影院" start="20261223082500 +0800" stop="20261223095500 +0800">
+    <title lang="zh">展昭·探案</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="军旅剧场" start="20261223042839 +0800" stop="20261223045838 +0800">
-    <title lang="zh">珍膳私享特膳粉11期</title>
+  <programme channel="军旅剧场" start="20261223081341 +0800" stop="20261223085927 +0800">
+    <title lang="zh">27_向着胜利前进</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//junlvjc17tvlbpdt08.jpg" />
   </programme>
-  <programme channel="动作电影" start="20261223031711 +0800" stop="20261223044918 +0800">
-    <title lang="zh">人口交易</title>
+  <programme channel="动作电影" start="20261223084236 +0800" stop="20261223091235 +0800">
+    <title lang="zh">珍膳私享特膳粉11期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//dongzuody17tvlbpdt04.jpg" />
   </programme>
-  <programme channel="古装剧场" start="20261223043409 +0800" stop="20261223050408 +0800">
-    <title lang="zh">珍膳私享特膳粉11期</title>
+  <programme channel="古装剧场" start="20261223082238 +0800" stop="20261223090818 +0800">
+    <title lang="zh">22_三国机密</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//guzhuangjc17tvlbpdt01.jpg" />
   </programme>
-  <programme channel="家庭剧场" start="20261223043829 +0800" stop="20261223052213 +0800">
-    <title lang="zh">26_四喜</title>
+  <programme channel="家庭剧场" start="20261223083823 +0800" stop="20261223091522 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiatingjc/19NCJQTJWT04.jpg" />
   </programme>
-  <programme channel="惊悚悬疑" start="20261223042752 +0800" stop="20261223045751 +0800">
+  <programme channel="惊悚悬疑" start="20261223085011 +0800" stop="20261223092010 +0800">
     <title lang="zh">珍膳私享特膳粉11期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jingsongxy17tvlbpdt03.jpg" />
   </programme>
-  <programme channel="热播精选" start="20261223043833 +0800" stop="20261223052722 +0800">
-    <title lang="zh">08_有翡</title>
+  <programme channel="热播精选" start="20261223083908 +0800" stop="20261223091607 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xiqumd/191206rbjxpdt.jpg" />
   </programme>
-  <programme channel="爱情喜剧" start="20261223042210 +0800" stop="20261223045209 +0800">
-    <title lang="zh">珍膳私享特膳粉11期</title>
+  <programme channel="爱情喜剧" start="20261223085331 +0800" stop="20261223093030 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//aiqingxj17tvlbpdt02.jpg" />
   </programme>
-  <programme channel="精品大剧" start="20261223043211 +0800" stop="20261223050210 +0800">
-    <title lang="zh">珍膳私享特膳粉11期</title>
+  <programme channel="精品大剧" start="20261223085347 +0800" stop="20261223093046 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jdaju170304jpdjkdpdt.jpg" />
   </programme>
-  <programme channel="黑莓电影" start="20261223034720 +0800" stop="20261223052232 +0800">
-    <title lang="zh">灵偶契约</title>
+  <programme channel="黑莓电影" start="20261223080226 +0800" stop="20261223092734 +0800">
+    <title lang="zh">唐门之神犼双雄</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-Supermovie/20190320hmth12.jpg" />
   </programme>
-  <programme channel="北京纪实" start="20261223042700 +0800" stop="20261223052000 +0800">
-    <title lang="zh">第三调解室</title>
+  <programme channel="北京纪实" start="20261223084000 +0800" stop="20261223091000 +0800">
+    <title lang="zh">乐在美食</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-beijingjishi/bjjstv.jpg" />
   </programme>
-  <programme channel="精品纪录" start="20261223043731 +0800" stop="20261223050730 +0800">
-    <title lang="zh">珍膳私享特膳粉11期</title>
+  <programme channel="精品纪录" start="20261223081842 +0800" stop="20261223090345 +0800">
+    <title lang="zh">11_二毛驴传奇</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jingpinjl/19NCJQTJWT16.jpg" />
   </programme>
-  <programme channel="金鹰纪实" start="20261223043500 +0800" stop="20261223050000 +0800">
-    <title lang="zh">看世界</title>
+  <programme channel="金鹰纪实" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">纪实真好看</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-jinyingjs/jyjs.jpg" />
   </programme>
-  <programme channel="中国功夫" start="20261223040432 +0800" stop="20261223044006 +0800">
-    <title lang="zh">09_墓王之王</title>
+  <programme channel="中国功夫" start="20261223081542 +0800" stop="20261223090040 +0800">
+    <title lang="zh">11_大武当</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//SD-1500k-576P-gzkongfu17tvlbpdt05.jpg" />
   </programme>
-  <programme channel="咪咕冬奥-雪上" start="20261223040800 +0800" stop="20261223045800 +0800">
-    <title lang="zh">我爱中国造（教育台版）04拥抱市场</title>
+  <programme channel="咪咕冬奥-雪上" start="20261223081800 +0800" stop="20261223090800 +0800">
+    <title lang="zh">我爱中国造（教育台版）09进军高端</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-migudongao5/DALBHBT0117.png" />
   </programme>
-  <programme channel="咪咕精彩足球" start="20261223040500 +0800" stop="20261223062000 +0800">
-    <title lang="zh">小众项目-2026粉力全开上海匹克球女双大奖赛</title>
+  <programme channel="咪咕精彩足球" start="20261223080000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">国球荣耀-2026WTT香港总决赛 男单决赛 雨果-户上隼辅</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-miguaoyun1/MGZQPDHHBGX1116.png" />
   </programme>
-  <programme channel="咪咕综合体育" start="20261223040000 +0800" stop="20261223044500 +0800">
-    <title lang="zh">英超精华-26/27赛季英超第12轮</title>
+  <programme channel="咪咕综合体育" start="20261223082500 +0800" stop="20261223100000 +0800">
+    <title lang="zh">当燃CBA-26/27赛季常规赛第6轮 浙江稠州金租-上海久事</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-miguaoyun2/MGZHPDHHBGX1116.png" />
   </programme>
-  <programme channel="哒啵电竞" start="20261223040643 +0800" stop="20261223052036 +0800">
-    <title lang="zh">西瓜-独一无二的星宝【元梦之星】</title>
+  <programme channel="哒啵电竞" start="20261223071732 +0800" stop="20261223091648 +0800">
+    <title lang="zh">游百道-生物图鉴【方舟】</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/dabodj/DBDJHB0322.jpg" />
   </programme>
-  <programme channel="精品体育" start="20261223040112 +0800" stop="20261223054347 +0800">
-    <title lang="zh">2025-26赛季意甲联赛第37轮：热那亚VS AC米兰</title>
+  <programme channel="精品体育" start="20261223072710 +0800" stop="20261223090555 +0800">
+    <title lang="zh">2025-26赛季意甲第35轮：萨索洛 VS AC米兰</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jtiyu17tvlbpdt18.jpg" />
   </programme>
-  <programme channel="高尔夫" start="20261223040000 +0800" stop="20261223052500 +0800">
-    <title lang="zh">ATP1000男子网球大师赛多伦多站</title>
+  <programme channel="高尔夫" start="20261223083000 +0800" stop="20261223095000 +0800">
+    <title lang="zh">美网资格赛第二轮:郑钦文-比雷尔</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/lvyoustv/weishigaoerfu.jpg" />
   </programme>
-  <programme channel="黑莓电竞" start="20261223041548 +0800" stop="20261223045516 +0800">
-    <title lang="zh">王木薯-天空极限生存2【迷你世界】</title>
+  <programme channel="黑莓电竞" start="20261223085335 +0800" stop="20261223095707 +0800">
+    <title lang="zh">小昊-房门毁灭者【和平精英】</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-Superwmyx/20190320hmth18.jpg" />
   </programme>
-  <programme channel="2022知乎答案奇遇夜" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="2022知乎答案奇遇夜" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">移动5G斗牛</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="怡伴健康" start="20261223035030 +0800" stop="20261223044314 +0800">
-    <title lang="zh">《养生堂2025》微醺背后的卒中危机</title>
+  <programme channel="怡伴健康" start="20261223083715 +0800" stop="20261223090353 +0800">
+    <title lang="zh">家乡味香5</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/ljiankangyouyue/ybjkpdt.jpg" />
   </programme>
-  <programme channel="潮妈辣婆" start="20261223043133 +0800" stop="20261223051444 +0800">
-    <title lang="zh">33_旗袍美探</title>
+  <programme channel="潮妈辣婆" start="20261223082351 +0800" stop="20261223090050 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//HD-1500k-720P-cmlapo17cjlbpdt5.jpg" />
   </programme>
-  <programme channel="炫舞未来" start="20261223040940 +0800" stop="20261223052639 +0800">
-    <title lang="zh">第8集 香青</title>
+  <programme channel="炫舞未来" start="20261223084406 +0800" stop="20261223092405 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-4000k-1080P-xwwl/xwwlhbpdt.jpg" />
   </programme>
-  <programme channel="睛彩广场舞" start="20261223032000 +0800" stop="20261223044000 +0800">
-    <title lang="zh">户外探险</title>
+  <programme channel="睛彩广场舞" start="20261223071000 +0800" stop="20261223104000 +0800">
+    <title lang="zh">2026北京城建密云马拉松</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/MIGU-8000k-1080P-jcgcw/JCGCWHBHB1009.jpg" />
   </programme>
-  <programme channel="精品综合" start="20261223030112 +0800" stop="20261223050549 +0800">
-    <title lang="zh">令人心动的offer第6季</title>
+  <programme channel="精品综合" start="20261223085128 +0800" stop="20261223092827 +0800">
+    <title lang="zh">三王圣果有机刺梨汁好物推荐</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mingxingdp/191206jpzhpdt.jpg" />
   </programme>
-  <programme channel="精品萌宠" start="20261223040910 +0800" stop="20261223045747 +0800">
-    <title lang="zh">02_身体的力量</title>
+  <programme channel="精品萌宠" start="20261223081756 +0800" stop="20261223090145 +0800">
+    <title lang="zh">02_姐妹情谊</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jingpinmc/JPMCHB.jpg" />
   </programme>
-  <programme channel="金牌综艺" start="20261223040350 +0800" stop="20261223044919 +0800">
-    <title lang="zh">37_画眉</title>
+  <programme channel="金牌综艺" start="20261223083604 +0800" stop="20261223092134 +0800">
+    <title lang="zh">12_无间（4K）</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/saishijx/19NCJQTJWT20.jpg" />
   </programme>
-  <programme channel="优购物" start="20261223042000 +0800" stop="20261223051000 +0800">
-    <title lang="zh">kgtoue智能体感语音操控负离子顶侧大吸力净烟机</title>
+  <programme channel="优购物" start="20261223083000 +0800" stop="20261223090000 +0800">
+    <title lang="zh">奢奈莎羊毛填充加护膝云暖裤男女款·女</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="家有购物" start="20261223041100 +0800" stop="20261223045100 +0800">
+  <programme channel="家有购物" start="20261223082100 +0800" stop="20261223090100 +0800">
     <title lang="zh">购物节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国天气" start="20261223042500 +0800" stop="20261223045000 +0800">
-    <title lang="zh">三农新气象</title>
+  <programme channel="中国天气" start="20261223085600 +0800" stop="20261223090000 +0800">
+    <title lang="zh">国内三天城市预报</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="乘风2026" start="20261223040000 +0800" stop="20261223060000 +0800">
+  <programme channel="乘风2026" start="20261223080000 +0800" stop="20261223100000 +0800">
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="军事评论" start="20261223041946 +0800" stop="20261223051335 +0800">
-    <title lang="zh">人间烟火气 浓浓故乡情</title>
+  <programme channel="军事评论" start="20261223083503 +0800" stop="20261223085933 +0800">
+    <title lang="zh">国防军事早报</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//junshipl17tvlbpdt07.jpg" />
   </programme>
-  <programme channel="农业致富" start="20261223040730 +0800" stop="20261223045253 +0800">
-    <title lang="zh">35_西北岁月</title>
+  <programme channel="农业致富" start="20261223084032 +0800" stop="20261223112017 +0800">
+    <title lang="zh">超级农人秀</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//nongyezf17tvlbpdt09.jpg" />
   </programme>
   <programme channel="咪咕冬奥-直击" start="20261223000000 +0800" stop="20261224000000 +0800">
